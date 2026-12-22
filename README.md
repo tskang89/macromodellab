@@ -11,7 +11,7 @@ GitHub Pages 로 배포한다.
 | `_quarto.yml` | 사이트 설정: 사이드바 메뉴(순서·이름), 테마, 수식(KaTeX), 렌더 대상 |
 | `_links.yml` | **메뉴별 외부 연결 주소(앱·저장소·설명서) — 링크는 여기서만 고친다** |
 | `index.qmd` | 한국어 첫 화면(사이트 루트) |
-| `ko/*.qmd` | 한국어 주제 페이지 5개, 한국은행 지방이전 의견 모음(`bok-relocation.qmd`) |
+| `ko/*.qmd` | 한국어 주제 페이지 5개 |
 | `en/*.qmd` | 영어판 초안(아직 렌더하지 않음) |
 | `guide/showcase.qmd` | 수식·코드·그림·표 서식 견본(메뉴에 없음, 검색 제외) |
 | `_extensions/links/` | `{{< links 키 >}}` 단축코드: `_links.yml` 값을 버튼으로 그린다 |
@@ -23,12 +23,6 @@ GitHub Pages 로 배포한다.
 `_links.yml` 에서 해당 항목의 `app`·`repo`·`doc` 에 주소를 넣고 푸시한다.
 빈 칸은 버튼이 나오지 않고, 셋 다 비면 '준비 중' 안내가 나온다.
 한국어판과 영어판이 같은 값을 쓴다.
-
-## 한국은행 지방이전 의견 모음
-
-`ko/bok-relocation.qmd` 는 자동 생성 파일이라 직접 고치지 않는다. `data/bok-relocation.json` 을 고치거나
-새 항목 파일을 `python scripts/bok_opinions.py --add new.json` 으로 넣는다(항목 꼴은 스크립트 머리말 참조).
-매일 오전 6시(이 PC 시각) Claude 예약 작업 `bok-relocation-daily` 가 새 의견을 찾아 넣고 푸시한다.
 
 ## 의견 보내기 버튼
 

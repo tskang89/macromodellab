@@ -51,8 +51,6 @@ website:
           href: ko/dsge.qmd
         - text: "HANK 모형"
           href: ko/hank.qmd
-        - text: "한국은행 지방이전 관련 각계 의견"
-          href: ko/bok-relocation.qmd
     # --- 영어 사이드바(준비 중) --------------------------------------------
     # - id: en
     #   title: "Macro Model Lab"
