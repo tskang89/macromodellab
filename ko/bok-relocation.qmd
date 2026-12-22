@@ -7,12 +7,12 @@ toc-title: "바로 가기"
 body-classes: mml-opinions
 ---
 
-<!-- 항목 추가: 해당 구역의 날짜 아래에 op-item 블록을 하나 더 넣고, 구역 제목의 건수를 고친다. -->
+<!-- 자동 생성: 직접 고치지 말고 data/bok-relocation.json 을 고친 뒤 scripts/bok_opinions.py 를 실행한다. -->
 
 ::: {.op-note}
-2026년 12월 16일부터 22일까지 나온 의견을 모았다. 정부의 제2차 공공기관 지방 이전 계획은 23일 발표될 예정이어서, 그 뒤의 상황은 담지 않았다.
+2026년 12월 16일부터 12월 22일까지 나온 의견을 모았다. 정부의 제2차 공공기관 지방 이전 계획은 12월 23일 발표될 예정이다.
 
-날짜는 발언일이나 게재일을 따랐고 최근 것부터 적었다. 저작권을 고려해 전문 대신 요지를 싣고 원문이나 보도 기사로 연결했다. 찬반 구분은 글의 전체 취지를 보고 편집자가 나눈 것이다.
+날짜는 발언일이나 게재일(한국 시간)을 따랐고 최근 것부터 적었다. 저작권을 고려해 전문 대신 요지를 싣고 원문이나 보도 기사로 연결했다. 찬반 구분은 글의 전체 취지를 보고 편집자가 나눈 것이다.
 :::
 
 ::: {.op-jump}
@@ -23,7 +23,7 @@ body-classes: mml-opinions
 
 본점 이전에 반대하거나, 협의 없는 이전 추진을 비판한 의견이다.
 
-### 12월 22일 (화) {#oppose-1222}
+### 12월 22일 (화) {#oppose-20261222}
 
 ::: {.op-item}
 [무소속 국회의원]{.op-org} [한동훈]{.op-name}
@@ -65,7 +65,7 @@ body-classes: mml-opinions
 [원문·기사]{.op-label} [미디어오늘](https://www.mediatoday.co.kr/news/articleView.html?idxno=339280){.op-link}
 :::
 
-### 12월 21일 (월) {#oppose-1221}
+### 12월 21일 (월) {#oppose-20261221}
 
 ::: {.op-item}
 [서울특별시장]{.op-org} [오세훈]{.op-name}
@@ -115,7 +115,7 @@ body-classes: mml-opinions
 [원문·기사]{.op-label} [천지일보](https://www.newscj.com/news/articleView.html?idxno=3459308){.op-link}
 :::
 
-### 12월 20일 (일) {#oppose-1220}
+### 12월 20일 (일) {#oppose-20261220}
 
 ::: {.op-item}
 [피터슨국제경제연구소(PIIE) 선임연구위원 · 전 IMF 수석이코노미스트]{.op-org} [모리스 옵스펠드]{.op-name} [해외]{.op-tag}
@@ -157,7 +157,7 @@ body-classes: mml-opinions
 [원문·기사]{.op-label} [도민연합뉴스](https://www.krcom.co.kr/news/articleView.html?idxno=302047){.op-link}
 :::
 
-### 12월 18일 (금) {#oppose-1218}
+### 12월 18일 (금) {#oppose-20261218}
 
 ::: {.op-item}
 [하버드대 교수 · 전 IMF 수석부총재]{.op-org} [기타 고피나스]{.op-name} [해외]{.op-tag}
@@ -207,7 +207,7 @@ X에 한은의 독립성이 훼손되고 있다고 적었다. 협의 없는 이�
 [원문·기사]{.op-label} [아시아투데이](https://www.asiatoday.co.kr/kn/view.php?key=20261217010007377){.op-link}
 :::
 
-### 12월 17일 (목) {#oppose-1217}
+### 12월 17일 (목) {#oppose-20261217}
 
 ::: {.op-item}
 [전 한국은행 총재]{.op-org} [이창용]{.op-name}
@@ -265,7 +265,7 @@ X에 한은의 독립성이 훼손되고 있다고 적었다. 협의 없는 이�
 [원문·기사]{.op-label} [세계일보](https://www.segye.com/newsView/20261217516278){.op-link}
 :::
 
-### 12월 16일 (수) {#oppose-1216}
+### 12월 16일 (수) {#oppose-20261216}
 
 ::: {.op-item}
 [한국은행 총재]{.op-org} [신현송]{.op-name}
@@ -279,7 +279,7 @@ X에 한은의 독립성이 훼손되고 있다고 적었다. 협의 없는 이�
 
 본점 이전을 지지하거나, 한은도 이전의 예외가 될 수 없다고 본 의견이다.
 
-### 12월 22일 (화) {#support-1222}
+### 12월 22일 (화) {#support-20261222}
 
 ::: {.op-item}
 [더불어민주당 원내대표]{.op-org} [한병도]{.op-name}
@@ -313,7 +313,7 @@ X에 한은의 독립성이 훼손되고 있다고 적었다. 협의 없는 이�
 [원문·기사]{.op-label} [미디어오늘 인용 기사](https://www.mediatoday.co.kr/news/articleView.html?idxno=339280){.op-link}
 :::
 
-### 12월 21일 (월) {#support-1221}
+### 12월 21일 (월) {#support-20261221}
 
 ::: {.op-item}
 [청와대]{.op-org} [관계자]{.op-name}
@@ -331,7 +331,7 @@ X에 한은의 독립성이 훼손되고 있다고 적었다. 협의 없는 이�
 [원문·기사]{.op-label} [경북매일](https://www.kbmaeil.com/article/20261221500208){.op-link}
 :::
 
-### 12월 20일 (일) {#support-1220}
+### 12월 20일 (일) {#support-20261220}
 
 ::: {.op-item}
 [대통령]{.op-org} [이재명]{.op-name}
@@ -365,7 +365,7 @@ X 글. 대구나 세종에서는 독립적 업무 수행이 안 되는 것은 �
 [원문·기사]{.op-label} [연합뉴스](https://www.yna.co.kr/view/AKR20261219058600546){.op-link} [경북신문 게재본](https://www.kbsm.net/news/view.php?idx=546765){.op-link}
 :::
 
-### 12월 19일 (토) {#support-1219}
+### 12월 19일 (토) {#support-20261219}
 
 ::: {.op-item}
 [세종상공회의소 · 한국여성경제인협회 세종지회]{.op-org} [입장문 · 논평]{.op-name}
@@ -375,7 +375,7 @@ X 글. 대구나 세종에서는 독립적 업무 수행이 안 되는 것은 �
 [원문·기사]{.op-label} [대전일보](https://www.daejonilbo.com/news/articleView.html?idxno=2321757){.op-link}
 :::
 
-### 12월 18일 (금) {#support-1218}
+### 12월 18일 (금) {#support-20261218}
 
 ::: {.op-item}
 [대통령]{.op-org} [이재명]{.op-name}
@@ -409,7 +409,7 @@ X 글(미국 현지시간). 금리 결정 등 정책의 독립성은 보장하�
 [원문·기사]{.op-label} [이세종경제](https://www.e-sejong.co.kr/news/articleView.html?idxno=14911){.op-link}
 :::
 
-### 12월 17일 (목) {#support-1217}
+### 12월 17일 (목) {#support-20261217}
 
 ::: {.op-item}
 [더불어민주당 정책위의장]{.op-org} [권칠승]{.op-name}
@@ -423,7 +423,7 @@ X 글(미국 현지시간). 금리 결정 등 정책의 독립성은 보장하�
 
 찬반을 밝히지 않았거나, 양쪽을 함께 짚으며 숙의와 절충을 주문한 의견이다.
 
-### 12월 22일 (화) {#neutral-1222}
+### 12월 22일 (화) {#neutral-20261222}
 
 ::: {.op-item}
 [연세대 경제학부 교수]{.op-org} [최상엽]{.op-name}
@@ -441,7 +441,7 @@ X 글(미국 현지시간). 금리 결정 등 정책의 독립성은 보장하�
 [원문·기사]{.op-label} [노컷뉴스](https://www.nocutnews.co.kr/news/6625132){.op-link}
 :::
 
-### 12월 21일 (월) {#neutral-1221}
+### 12월 21일 (월) {#neutral-20261221}
 
 ::: {.op-item}
 [UC버클리 석좌교수]{.op-org} [배리 아이컨그린]{.op-name} [해외]{.op-tag}
@@ -491,7 +491,7 @@ X 글(미국 현지시간). 금리 결정 등 정책의 독립성은 보장하�
 [원문·기사]{.op-label} [한겨레](https://www.hani.co.kr/arti/opinion/editorial/1293024.html){.op-link}
 :::
 
-### 12월 20일 (일) {#neutral-1220}
+### 12월 20일 (일) {#neutral-20261220}
 
 ::: {.op-item}
 [서울신문]{.op-org} [경제학자 7명 의견 종합]{.op-name}
@@ -517,7 +517,7 @@ X 글(미국 현지시간). 금리 결정 등 정책의 독립성은 보장하�
 [원문·기사]{.op-label} [대경일보](https://www.dkilbo.com/news/articleView.html?idxno=565210){.op-link}
 :::
 
-### 12월 19일 (토) {#neutral-1219}
+### 12월 19일 (토) {#neutral-20261219}
 
 ::: {.op-item}
 [국제결제은행(BIS)]{.op-org} [공식 답변]{.op-name} [해외]{.op-tag}
@@ -527,7 +527,7 @@ X 글(미국 현지시간). 금리 결정 등 정책의 독립성은 보장하�
 [원문·기사]{.op-label} [디지털타임스](https://www.dt.co.kr/article/12101420){.op-link} [EBN](https://www.ebn.co.kr/news/articleView.html?idxno=1734854){.op-link} [코리아헤럴드](https://www.koreaherald.com/article/10975134){.op-link} [조선일보](https://www.chosun.com/economy/economy_general/2026/12/20/XAL3XCO2BZFGLHBSBJTBOMVHLQ){.op-link}
 :::
 
-### 12월 18일 (금) {#neutral-1218}
+### 12월 18일 (금) {#neutral-20261218}
 
 ::: {.op-item}
 [경향신문]{.op-org} [사설]{.op-name}

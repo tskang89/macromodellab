@@ -24,6 +24,12 @@ GitHub Pages 로 배포한다.
 빈 칸은 버튼이 나오지 않고, 셋 다 비면 '준비 중' 안내가 나온다.
 한국어판과 영어판이 같은 값을 쓴다.
 
+## 한국은행 지방이전 의견 모음
+
+`ko/bok-relocation.qmd` 는 자동 생성 파일이라 직접 고치지 않는다. `data/bok-relocation.json` 을 고치거나
+새 항목 파일을 `python scripts/bok_opinions.py --add new.json` 으로 넣는다(항목 꼴은 스크립트 머리말 참조).
+매일 오전 6시(이 PC 시각) Claude 예약 작업 `bok-relocation-daily` 가 새 의견을 찾아 넣고 푸시한다.
+
 ## 의견 보내기 버튼
 
 앱 페이지 오른쪽 아래의 '의견 보내기'는 `_links.yml` 맨 위 `feedback` 주소로 메일 양식을 연다
