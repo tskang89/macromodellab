@@ -11,7 +11,7 @@ GitHub Pages 로 배포한다.
 | `_quarto.yml` | 사이트 설정: 사이드바 메뉴(순서·이름), 테마, 수식(KaTeX), 렌더 대상 |
 | `_links.yml` | **메뉴별 외부 연결 주소(앱·저장소·설명서) — 링크는 여기서만 고친다** |
 | `index.qmd` | 한국어 첫 화면(사이트 루트) |
-| `ko/*.qmd` | 한국어 주제 페이지 5개 |
+| `ko/*.qmd` | 한국어 주제 페이지 5개, 한국은행 지방이전 의견 모음(`bok-relocation.qmd`) |
 | `en/*.qmd` | 영어판 초안(아직 렌더하지 않음) |
 | `guide/showcase.qmd` | 수식·코드·그림·표 서식 견본(메뉴에 없음, 검색 제외) |
 | `_extensions/links/` | `{{< links 키 >}}` 단축코드: `_links.yml` 값을 버튼으로 그린다 |

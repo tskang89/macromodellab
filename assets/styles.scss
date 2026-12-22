@@ -425,3 +425,51 @@ body.mml-revealed .mml-hero-art .art-gdp { animation: mml-draw 2.2s .3s var(--mm
   &.is-live { color: #1f6b4a; background: #e6f4ec; }
   &.is-soon { color: #6a7280; background: #eef0f3; }
 }
+
+// ================================================================ 의견 모음(ko/bok-relocation)
+body.mml-opinions {
+  h2 { padding-bottom: 0.5rem; border-bottom: 2px solid $navy-700; }
+  h3 { font-size: 1.05rem; color: $text-muted; }
+}
+.op-count { font-size: 0.9rem; font-weight: 600; color: $text-muted; margin-left: 0.3rem; }
+#TOC .op-count { display: none; }
+.op-note {
+  padding: 1rem 1.2rem;
+  background: $sidebar-bg;
+  border-radius: 8px;
+  color: $text-muted;
+  font-size: 0.94rem;
+  p:last-child { margin-bottom: 0; }
+}
+.op-jump {
+  margin: 1.2rem 0 2.6rem;
+  p { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 0; }
+  a {
+    padding: 0.4rem 1rem;
+    border: 1px solid $navy-700;
+    border-radius: 8px;
+    color: $navy-700;
+    font-weight: 600;
+    text-decoration: none;
+    &:hover { background: rgba($navy-700, 0.06); }
+  }
+}
+.op-item {
+  padding: 0.95rem 0;
+  border-bottom: 1px solid $border-color;
+  p { margin: 0 0 0.35rem; }
+  p:last-child { margin-bottom: 0; font-size: 0.92rem; }
+}
+.op-name { font-size: 1.08rem; font-weight: 700; color: $headings-color; }
+.op-org { font-weight: 600; color: $navy-700; margin-right: 0.35rem; }
+.op-tag {
+  margin-left: 0.35rem;
+  padding: 0.08rem 0.5rem;
+  border-radius: 999px;
+  background: rgba($gold, 0.18);
+  color: #6f4f17;
+  font-size: 0.74rem;
+  font-weight: 600;
+}
+.op-label { color: $text-muted; margin-right: 0.4rem; }
+.op-link { margin-right: 0.7rem; font-weight: 600; }
